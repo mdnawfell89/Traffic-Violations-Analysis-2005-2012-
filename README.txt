@@ -30,16 +30,6 @@ This project analyzes police violation data collected between 2005 and 2012. The
 - SQL (SSMS)
 - Power BI (Data visualization and reporting)
 
-
-
-
-## Potential Next Steps
-
-- Incorporate geographic data (if available) for spatial analysis.
-- Develop a predictive model for high-risk violation periods.
-
-## Contact
-
 For questions, collaboration, or feedback, feel free to reach out:
 
 - LinkedIn: [https://www.linkedin.com/in/mohammed-al-tameemi-1b4aab1b5/]
