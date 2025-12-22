@@ -32,5 +32,5 @@ This project analyzes police violation data collected between 2005 and 2012. The
 
 For questions, collaboration, or feedback, feel free to reach out:
 
-- LinkedIn: [https://www.linkedin.com/in/mohammed-al-tameemi-1b4aab1b5/]
+- LinkedIn: [https://www.linkedin.com/in/mohammed-al-tameemi-506a8a390/]
 - Email: [mdnawfell@gmail.com ]
